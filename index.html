@@ -472,5 +472,22 @@ document.getElementById("year").textContent =
     new Date().getFullYear();
 </script>
 
+<script type="module">
+  import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+  const SUPABASE_URL = 'https://ughuudnqyvytfufkzphi.supabase.co';
+
+  const SUPABASE_ANON_KEY = 'PASTE_YOUR_PUBLISHABLE_KEY_HERE';
+
+  const supabase = createClient(
+    SUPABASE_URL,
+    SUPABASE_ANON_KEY
+  );
+
+  window.supabaseClient = supabase;
+
+  console.log('NAVI Supabase Connected');
+</script>
+
 </body>
 </html>
