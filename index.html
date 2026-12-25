@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NAVI ADS - Smart Digital Advertising and Creative Marketing Solutions">
+<title>NAVI ADS | Grow Your Business</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(8,13,27,0.96);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #202b42;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #00d9ff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+.hero {
+    min-height: 650px;
+    padding: 110px 8%;
+    display: flex;
+    align-items: center;
+    background:
+    radial-gradient(circle at 80% 30%, #123b6c 0%, transparent 35%),
+    linear-gradient(135deg, #080d1b, #101d36);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    color: #00d9ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    margin: 22px 0;
+}
+
+h1 span {
+    color: #00d9ff;
+}
+
+.hero p {
+    color: #b5c1d4;
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00d9ff;
+    color: #06101e;
+    padding: 14px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #aab6c9;
+    margin-bottom: 45px;
+}
+
+.services {
+    background: #0d1425;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #151f35;
+    padding: 30px;
+    border: 1px solid #253653;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #00d9ff;
+}
+
+.card .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #00d9ff;
+}
+
+.card p {
+    color: #aab6c9;
+    font-size: 14px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #b5c1d4;
+    margin-bottom: 18px;
+}
+
+.about-box {
+    background: linear-gradient(135deg,#123b6c,#101d36);
+    padding: 55px 30px;
+    text-align: center;
+    border-radius: 18px;
+    border: 1px solid #00d9ff;
+}
+
+.about-box strong {
+    display: block;
+    font-size: 38px;
+    color: #00d9ff;
+}
+
+.why {
+    background: #0d1425;
+}
+
+.contact {
+    text-align: center;
+    background: linear-gradient(135deg,#10284b,#080d1b);
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #b5c1d4;
+    margin-bottom: 28px;
+}
+
+footer {
+    background: #050914;
+    padding: 30px 8%;
+    text-align: center;
+    color: #8794a9;
+    border-top: 1px solid #202b42;
+}
+
+footer span {
+    color: #00d9ff;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 80px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title,
+    .about h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NAVI <span>ADS.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tag">CREATIVE DIGITAL MARKETING AGENCY</div>
+
+        <h1>
+            Grow Your Brand.<br>
+            <span>Reach The World.</span>
+        </h1>
+
+        <p>
+            Welcome to NAVI ADS. We help businesses build
+            their digital presence through creative advertising,
+            smart marketing and powerful digital solutions.
+        </p>
+
+        <a href="#services" class="btn">Explore Our Services</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <div>
+        <div class="tag">WHO WE ARE</div>
+
+        <h2>Welcome to NAVI ADS</h2>
+
+        <p>
+            We believe every business deserves a strong
+            digital identity. NAVI ADS is focused on helping
+            brands connect with their audience.
+        </p>
+
+        <p>
+            Our mission is to combine creativity, technology
+            and smart advertising strategies to help businesses
+            grow in the digital world.
+        </p>
+
+        <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+
+    <div class="about-box">
+        <strong>NAVI ADS</strong>
+        <h3>Your Growth. Our Mission.</h3>
+        <p>Creative Ideas. Digital Impact.</p>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <div class="tag" style="text-align:center;">
+        WHAT WE DO
+    </div>
+
+    <h2 class="section-title">Our Services</h2>
+
+    <p class="section-subtitle">
+        Digital solutions designed to move your business forward.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📱</div>
+            <h3>Social Media Advertising</h3>
+            <p>
+                Build brand awareness and connect with
+                your customers through social media campaigns.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Digital Marketing</h3>
+            <p>
+                Reach the right audience with creative
+                digital marketing strategies.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Creative Designing</h3>
+            <p>
+                Create attractive visuals and promotional
+                content for your business.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Website Solutions</h3>
+            <p>
+                Build a professional online presence
+                with modern website experiences.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📈</div>
+            <h3>Brand Growth</h3>
+            <p>
+                Strengthen your brand identity and
+                build lasting customer relationships.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>Smart Strategies</h3>
+            <p>
+                Turn fresh ideas into effective
+                advertising and marketing solutions.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="why">
+
+    <div class="tag" style="text-align:center;">
+        WHY NAVI ADS
+    </div>
+
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <p class="section-subtitle">
+        Your business deserves creativity, quality and dedication.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Creative Approach</h3>
+            <p>Fresh ideas for a memorable brand identity.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Customer Focus</h3>
+            <p>Your business goals always come first.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Growth Mindset</h3>
+            <p>Focused on helping your brand move forward.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+
+    <div class="tag">LET'S WORK TOGETHER</div>
+
+    <h2>Ready to Grow Your Business?</h2>
+
+    <p>
+        Have an idea or want to promote your brand?
+        Let's create something amazing together.
+    </p>
+
+    <a href="mailto:YOUR_EMAIL@example.com" class="btn">
+        Contact NAVI ADS
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    <div class="logo">NAVI <span>ADS.</span></div>
+
+    <p>
+        Creative Digital Advertising & Marketing Solutions
+    </p>
+
+    <p>
+        © <span id="year"></span> NAVI ADS. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
